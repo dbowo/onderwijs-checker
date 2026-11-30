@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-11-30T09:38:13+00:00",
+ "bijgewerkt": "2026-11-30T12:12:56+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\"",
+   "url": "https://vrtnws.be/p.JN4Q6m7KZ",
+   "datum": "2026-11-30"
+  },
   {
    "site": "Nieuwsblad",
    "titel": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten",
@@ -171,6 +177,17 @@
   }
  ],
  "onderwerpen": [
+  {
+   "datum": "2026-11-30",
+   "onderwerp": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\"",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.JN4Q6m7KZ",
+     "titel": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\""
+    }
+   ]
+  },
   {
    "datum": "2026-11-27",
    "onderwerp": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten",
@@ -402,17 +419,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.ew4bGVlpB",
      "titel": "Deeltijds kunstonderwijs in Gent groeit met 20 procent op 5 jaar tijd: \"Professioneel, toegankelijk en betaalbaar\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-17",
-   "onderwerp": "Vlaamse studenten betogen mee tegen duurder onderwijs. “Vrije tijd? Ik moet studies combineren met drie werkdagen per week”",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/vlaamse-studenten-betogen-mee-tegen-duurder-onderwijs-vrije-tijd-ik-moet-studies-combineren-met-drie-werkdagen-per-week~ac18d342/",
-     "titel": "Vlaamse studenten betogen mee tegen duurder onderwijs. “Vrije tijd? Ik moet studies combineren met drie werkdagen per week”"
     }
    ]
   }
