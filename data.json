@@ -1,6 +1,42 @@
 {
- "bijgewerkt": "2026-11-30T20:56:26+00:00",
+ "bijgewerkt": "2026-12-01T07:27:16+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Twee extra Vlaamse scholen mogen studierichting Defensie en Veiligheid geven",
+   "url": "https://www.hln.be/onderwijs/twee-extra-vlaamse-scholen-mogen-studierichting-defensie-en-veiligheid-geven~a085b20a/",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "HLN",
+   "titel": "Inspectie van Financiën heeft vragen bij aankoop van elf extra F-35’s",
+   "url": "https://www.hln.be/binnenland/inspectie-van-financien-heeft-vragen-bij-aankoop-van-elf-extra-f-35s~a0418294/",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
+   "url": "https://www.nieuwsblad.be/onderwijs/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350452.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's",
+   "url": "https://www.nieuwsblad.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350364.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "GVA",
+   "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
+   "url": "https://www.gva.be/binnenland/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350487.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "GVA",
+   "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's",
+   "url": "https://www.gva.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350373.html",
+   "datum": "2026-12-01"
+  },
   {
    "site": "VRT NWS",
    "titel": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\"",
@@ -183,6 +219,48 @@
   }
  ],
  "onderwerpen": [
+  {
+   "datum": "2026-12-01",
+   "onderwerp": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350487.html",
+     "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven"
+    },
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/onderwijs/twee-extra-vlaamse-scholen-mogen-studierichting-defensie-en-veiligheid-geven~a085b20a/",
+     "titel": "Twee extra Vlaamse scholen mogen studierichting Defensie en Veiligheid geven"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350452.html",
+     "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-01",
+   "onderwerp": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350373.html",
+     "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's"
+    },
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/inspectie-van-financien-heeft-vragen-bij-aankoop-van-elf-extra-f-35s~a0418294/",
+     "titel": "Inspectie van Financiën heeft vragen bij aankoop van elf extra F-35’s"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350364.html",
+     "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's"
+    }
+   ]
+  },
   {
    "datum": "2026-11-30",
    "onderwerp": "Vieze geur in het kapsel door gebakken frietjes of koeienstal? Deze studenten scoren met haarspray: “25 euro voor een flesje, maar het zijn de laatste”",
@@ -403,28 +481,6 @@
      "site": "HLN",
      "url": "https://www.hln.be/binnenland/kinderrechtencommissariaat-waarschuwt-voor-onzichtbare-thuiszitters~a6fa53fe/",
      "titel": "Kinderrechtencommissariaat waarschuwt voor onzichtbare thuiszitters"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-19",
-   "onderwerp": "Opleiding basisverpleegkunde verhuist definitief naar hogescholen: “De keuze is gemaakt”",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/onderwijs/opleiding-basisverpleegkunde-verhuist-definitief-naar-hogescholen-de-keuze-is-gemaakt~a54e1853/",
-     "titel": "Opleiding basisverpleegkunde verhuist definitief naar hogescholen: “De keuze is gemaakt”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-18",
-   "onderwerp": "“Mogen Italianen dan ook nog maar 1 keer per week pasta eten?”: De Gucht niet te spreken over nieuwe Vlaamse richtlijnen schoolmaaltijden",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/mogen-italianen-dan-ook-nog-maar-1-keer-per-week-pasta-eten-de-gucht-niet-te-spreken-over-nieuwe-vlaamse-richtlijnen-schoolmaaltijden~a8da8e79/",
-     "titel": "“Mogen Italianen dan ook nog maar 1 keer per week pasta eten?”: De Gucht niet te spreken over nieuwe Vlaamse richtlijnen schoolmaaltijden"
     }
    ]
   }
