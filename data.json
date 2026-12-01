@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01T13:17:12+00:00",
+ "bijgewerkt": "2026-12-01T16:13:43+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -59,6 +59,18 @@
    "site": "GVA",
    "titel": "Mensenrechteninstituut: “School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht”",
    "url": "https://www.gva.be/binnenland/mensenrechteninstituut-school-in-aarschot-discrimineerde-leerlinge-door-haar-niet-mee-te-nemen-op-driedaagse-natuurtocht/165354500.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”",
+   "url": "https://www.nieuwsblad.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165354685.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "GVA",
+   "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”",
+   "url": "https://www.gva.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165381290.html",
    "datum": "2026-12-01"
   },
   {
@@ -307,6 +319,22 @@
    ]
   },
   {
+   "datum": "2026-12-01",
+   "onderwerp": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165381290.html",
+     "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165354685.html",
+     "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”"
+    }
+   ]
+  },
+  {
    "datum": "2026-11-30",
    "onderwerp": "Vieze geur in het kapsel door gebakken frietjes of koeienstal? Deze studenten scoren met haarspray: “25 euro voor een flesje, maar het zijn de laatste”",
    "links": [
@@ -504,17 +532,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.5waxo9ZbR",
      "titel": "Middelbare school in Kortrijk met 600 leerlingen dicht door groot waterlek dat elektriciteitspanne veroorzaakt"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-20",
-   "onderwerp": "Hogeschool UCLL deelt aan 100 scholen in Limburg en Vlaams-Brabant lespakketten uit: \"Kinderen hebben het recht gehoord te worden\"",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.M9mWAap9q",
-     "titel": "Hogeschool UCLL deelt aan 100 scholen in Limburg en Vlaams-Brabant lespakketten uit: \"Kinderen hebben het recht gehoord te worden\""
     }
    ]
   }
