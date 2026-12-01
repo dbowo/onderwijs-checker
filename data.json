@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-01T07:27:16+00:00",
+ "bijgewerkt": "2026-12-01T10:43:59+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -35,6 +35,30 @@
    "site": "GVA",
    "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's",
    "url": "https://www.gva.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350373.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht, oordeelt Mensenrechteninstituut",
+   "url": "https://vrtnws.be/p.lObaEZ55o",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "HLN",
+   "titel": "Inspectie van Financiën heeft vragen bij aankoop 11 extra F-35’s, Francken ontkent kostenexplosie",
+   "url": "https://www.hln.be/binnenland/inspectie-van-financien-heeft-vragen-bij-aankoop-11-extra-f-35s-francken-ontkent-kostenexplosie~a0418294/",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Mensenrechteninstituut: “School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht”",
+   "url": "https://www.nieuwsblad.be/binnenland/mensenrechteninstituut-school-in-aarschot-discrimineerde-leerlinge-door-haar-niet-mee-te-nemen-op-driedaagse-natuurtocht/165354346.html",
+   "datum": "2026-12-01"
+  },
+  {
+   "site": "GVA",
+   "titel": "Mensenrechteninstituut: “School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht”",
+   "url": "https://www.gva.be/binnenland/mensenrechteninstituut-school-in-aarschot-discrimineerde-leerlinge-door-haar-niet-mee-te-nemen-op-driedaagse-natuurtocht/165354500.html",
    "datum": "2026-12-01"
   },
   {
@@ -262,6 +286,27 @@
    ]
   },
   {
+   "datum": "2026-12-01",
+   "onderwerp": "School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht, oordeelt Mensenrechteninstituut",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/mensenrechteninstituut-school-in-aarschot-discrimineerde-leerlinge-door-haar-niet-mee-te-nemen-op-driedaagse-natuurtocht/165354500.html",
+     "titel": "Mensenrechteninstituut: “School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht”"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/mensenrechteninstituut-school-in-aarschot-discrimineerde-leerlinge-door-haar-niet-mee-te-nemen-op-driedaagse-natuurtocht/165354346.html",
+     "titel": "Mensenrechteninstituut: “School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht”"
+    },
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.lObaEZ55o",
+     "titel": "School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht, oordeelt Mensenrechteninstituut"
+    }
+   ]
+  },
+  {
    "datum": "2026-11-30",
    "onderwerp": "Vieze geur in het kapsel door gebakken frietjes of koeienstal? Deze studenten scoren met haarspray: “25 euro voor een flesje, maar het zijn de laatste”",
    "links": [
@@ -470,17 +515,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.M9mWAap9q",
      "titel": "Hogeschool UCLL deelt aan 100 scholen in Limburg en Vlaams-Brabant lespakketten uit: \"Kinderen hebben het recht gehoord te worden\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-19",
-   "onderwerp": "Kinderrechtencommissariaat waarschuwt voor onzichtbare thuiszitters",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/kinderrechtencommissariaat-waarschuwt-voor-onzichtbare-thuiszitters~a6fa53fe/",
-     "titel": "Kinderrechtencommissariaat waarschuwt voor onzichtbare thuiszitters"
     }
    ]
   }
