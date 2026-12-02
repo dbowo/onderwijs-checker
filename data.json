@@ -1,6 +1,24 @@
 {
- "bijgewerkt": "2026-12-01T22:03:01+00:00",
+ "bijgewerkt": "2026-12-02T07:28:50+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
+   "url": "https://vrtnws.be/p.w70aRanpE",
+   "datum": "2026-12-02"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
+   "url": "https://www.nieuwsblad.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165359330.html",
+   "datum": "2026-12-02"
+  },
+  {
+   "site": "GVA",
+   "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
+   "url": "https://www.gva.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165404602.html",
+   "datum": "2026-12-02"
+  },
   {
    "site": "HLN",
    "titel": "Twee extra Vlaamse scholen mogen studierichting Defensie en Veiligheid geven",
@@ -256,6 +274,33 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-02",
+   "onderwerp": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165404602.html",
+     "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165359330.html",
+     "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-02",
+   "onderwerp": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.w70aRanpE",
+     "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-01",
    "onderwerp": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
    "links": [
@@ -510,28 +555,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.M9mk0Vjpy",
      "titel": "Sint-Martinusscholen Herk-de-Stad plannen nieuwe school op revalidatiesite Sint-Ursula: \"Onderwijs en zorg samenbrengen\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-22",
-   "onderwerp": "Ruim helft van startende voedingszaken krijgt ongunstig resultaat bij eerste inspectie voor voedselveiligheid",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/economie/ruim-helft-van-startende-voedingszaken-krijgt-ongunstig-resultaat-bij-eerste-inspectie-voor-voedselveiligheid~ab19d8e2/",
-     "titel": "Ruim helft van startende voedingszaken krijgt ongunstig resultaat bij eerste inspectie voor voedselveiligheid"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-20",
-   "onderwerp": "Middelbare school in Kortrijk met 600 leerlingen dicht door groot waterlek dat elektriciteitspanne veroorzaakt",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.5waxo9ZbR",
-     "titel": "Middelbare school in Kortrijk met 600 leerlingen dicht door groot waterlek dat elektriciteitspanne veroorzaakt"
     }
    ]
   }
