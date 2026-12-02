@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-02T13:17:32+00:00",
+ "bijgewerkt": "2026-12-02T16:27:26+00:00",
  "artikels": [
   {
    "site": "VRT NWS",
@@ -17,6 +17,12 @@
    "site": "GVA",
    "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
    "url": "https://www.gva.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165404602.html",
+   "datum": "2026-12-02"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
+   "url": "https://vrtnws.be/p.BlY9kP4eG",
    "datum": "2026-12-02"
   },
   {
@@ -301,6 +307,17 @@
    ]
   },
   {
+   "datum": "2026-12-02",
+   "onderwerp": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.BlY9kP4eG",
+     "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-01",
    "onderwerp": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
    "links": [
@@ -544,17 +561,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.ZWK48pdvl",
      "titel": "Twee leerlingen gewond na steekincident op school in Bazel, parket opent onderzoek"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "onderwerp": "Sint-Martinusscholen Herk-de-Stad plannen nieuwe school op revalidatiesite Sint-Ursula: \"Onderwijs en zorg samenbrengen\"",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.M9mk0Vjpy",
-     "titel": "Sint-Martinusscholen Herk-de-Stad plannen nieuwe school op revalidatiesite Sint-Ursula: \"Onderwijs en zorg samenbrengen\""
     }
    ]
   }
