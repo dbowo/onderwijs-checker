@@ -1,6 +1,24 @@
 {
- "bijgewerkt": "2026-12-02T22:05:18+00:00",
+ "bijgewerkt": "2026-12-03T07:33:26+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Akkoord over lerarenloopbaanpact na jaren onderhandelen in zicht",
+   "url": "https://www.hln.be/onderwijs/akkoord-over-lerarenloopbaanpact-na-jaren-onderhandelen-in-zicht~a4d66e49/",
+   "datum": "2026-12-03"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
+   "url": "https://www.nieuwsblad.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467117.html",
+   "datum": "2026-12-03"
+  },
+  {
+   "site": "GVA",
+   "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
+   "url": "https://www.gva.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467161.html",
+   "datum": "2026-12-03"
+  },
   {
    "site": "VRT NWS",
    "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
@@ -280,6 +298,27 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-03",
+   "onderwerp": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467161.html",
+     "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies"
+    },
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/onderwijs/akkoord-over-lerarenloopbaanpact-na-jaren-onderhandelen-in-zicht~a4d66e49/",
+     "titel": "Akkoord over lerarenloopbaanpact na jaren onderhandelen in zicht"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467117.html",
+     "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "onderwerp": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
    "links": [
@@ -545,22 +584,6 @@
      "site": "HLN",
      "url": "https://www.hln.be/binnenland/deze-reizigers-raken-vandaag-niet-thuis-op-school-of-op-het-werk-door-staking-luchtverkeersleiders-onze-verlofdagen-zijn-op-dus-dit-kost-ons-loon~a5db8c4d/",
      "titel": "Deze reizigers raken vandaag niet thuis, op school of op het werk door staking luchtverkeersleiders: “Onze verlofdagen zijn op, dus dit kost ons loon”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "onderwerp": "Twee leerlingen gewond na steekincident op school in Bazel, parket opent onderzoek",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/beveren-kruibeke-zwijndrecht/twee-leerlingen-gewond-bij-steekincident-op-school-in-kruibeke~acd66298/",
-     "titel": "Twee leerlingen gewond bij steekincident op school in Kruibeke"
-    },
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.ZWK48pdvl",
-     "titel": "Twee leerlingen gewond na steekincident op school in Bazel, parket opent onderzoek"
     }
    ]
   }
