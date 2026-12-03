@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-03T19:08:43+00:00",
+ "bijgewerkt": "2026-12-03T21:59:55+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -17,6 +17,12 @@
    "site": "GVA",
    "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
    "url": "https://www.gva.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467161.html",
+   "datum": "2026-12-03"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Leerkrachten Don Bosco Genk zeggen vertrouwen op in directie na extreem pestgedrag, school stelt crisismanager aan",
+   "url": "https://www.nieuwsblad.be/binnenland/leerkrachten-don-bosco-genk-zeggen-vertrouwen-op-in-directie-na-extreem-pestgedrag-school-stelt-crisismanager-aan/165507523.html",
    "datum": "2026-12-03"
   },
   {
@@ -319,6 +325,17 @@
    ]
   },
   {
+   "datum": "2026-12-03",
+   "onderwerp": "Leerkrachten Don Bosco Genk zeggen vertrouwen op in directie na extreem pestgedrag, school stelt crisismanager aan",
+   "links": [
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/leerkrachten-don-bosco-genk-zeggen-vertrouwen-op-in-directie-na-extreem-pestgedrag-school-stelt-crisismanager-aan/165507523.html",
+     "titel": "Leerkrachten Don Bosco Genk zeggen vertrouwen op in directie na extreem pestgedrag, school stelt crisismanager aan"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-02",
    "onderwerp": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
    "links": [
@@ -573,17 +590,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.11pqxAamq",
      "titel": "Leerlingen GO! atheneum Geraardsbergen winnen wedstrijd van Belgische marine in Zeebrugge"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-23",
-   "onderwerp": "Deze reizigers raken vandaag niet thuis, op school of op het werk door staking luchtverkeersleiders: “Onze verlofdagen zijn op, dus dit kost ons loon”",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/deze-reizigers-raken-vandaag-niet-thuis-op-school-of-op-het-werk-door-staking-luchtverkeersleiders-onze-verlofdagen-zijn-op-dus-dit-kost-ons-loon~a5db8c4d/",
-     "titel": "Deze reizigers raken vandaag niet thuis, op school of op het werk door staking luchtverkeersleiders: “Onze verlofdagen zijn op, dus dit kost ons loon”"
     }
    ]
   }
