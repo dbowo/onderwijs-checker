@@ -1,6 +1,48 @@
 {
- "bijgewerkt": "2026-12-03T21:59:55+00:00",
+ "bijgewerkt": "2026-12-04T06:10:41+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Vertrouwensbreuk tussen leerkrachten en directie middelbare school Don Bosco in Genk: personeel vraagt strenger tuchtbeleid",
+   "url": "https://vrtnws.be/p.xZYLLamB4",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\"",
+   "url": "https://vrtnws.be/p.Nv3y1pye1",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Voortaan in elke regio maar één hogeschool per opleiding",
+   "url": "https://www.nieuwsblad.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530003.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen",
+   "url": "https://www.nieuwsblad.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165352426.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "GVA",
+   "titel": "Voortaan in elke regio maar één hogeschool per opleiding",
+   "url": "https://www.gva.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530015.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "GVA",
+   "titel": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus",
+   "url": "https://www.gva.be/binnenland/minister-demir-wil-volle-klassen-maar-busregeling-de-lijn-gaat-al-in-vakantiemodus/165151358.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "GVA",
+   "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen",
+   "url": "https://www.gva.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165513192.html",
+   "datum": "2026-12-04"
+  },
   {
    "site": "HLN",
    "titel": "Akkoord over lerarenloopbaanpact na jaren onderhandelen in zicht",
@@ -304,6 +346,71 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-04",
+   "onderwerp": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.BlY9kP4eG",
+     "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "onderwerp": "Voortaan in elke regio maar één hogeschool per opleiding",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530015.html",
+     "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530003.html",
+     "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "onderwerp": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/minister-demir-wil-volle-klassen-maar-busregeling-de-lijn-gaat-al-in-vakantiemodus/165151358.html",
+     "titel": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "onderwerp": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165513192.html",
+     "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165352426.html",
+     "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-04",
+   "onderwerp": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\"",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.Nv3y1pye1",
+     "titel": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\""
+    }
+   ]
+  },
+  {
    "datum": "2026-12-03",
    "onderwerp": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
    "links": [
@@ -359,17 +466,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.w70aRanpE",
      "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "onderwerp": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.BlY9kP4eG",
-     "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld"
     }
    ]
   },
@@ -541,55 +637,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/school-schakelt-rest-van-de-week-over-op-afstandsonderwijs-door-tuchtproblemen-lesgeven-zit-er-niet-meer-in/165069421.html",
      "titel": "School schakelt rest van de week over op afstandsonderwijs door tuchtproblemen: “Lesgeven zit er niet meer in”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "onderwerp": "Economische Inspectie neemt 6 banken onder de loep: betaalden ze klanten terug na phishing?",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/economische-inspectie-neemt-duizenden-gevallen-van-phishing-onder-de-loep-in-onderzoek-naar-aanpak-6-grootste-belgische-banken~a933aa5e/",
-     "titel": "Economische Inspectie neemt duizenden gevallen van phishing onder de loep in onderzoek naar aanpak 6 grootste Belgische banken"
-    },
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.qENMJl3xV",
-     "titel": "Economische Inspectie neemt 6 banken onder de loep: betaalden ze klanten terug na phishing?"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "onderwerp": "Schoolvoorbeeld van deportatiebeleid Trump vertrekt: “Migrant Abrego Garcia verlaat VS vrijwillig”",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/buitenland/schoolvoorbeeld-van-deportatiebeleid-trump-vertrekt-migrant-abrego-garcia-verlaat-vs-vrijwillig~a79c6d94/",
-     "titel": "Schoolvoorbeeld van deportatiebeleid Trump vertrekt: “Migrant Abrego Garcia verlaat VS vrijwillig”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "onderwerp": "Nieuw dak, extra klaslokalen en buitenklassen: Diestse gemeentescholen krijgen opknapbeurt na overstap naar GO!",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.xZY8dB74e",
-     "titel": "Nieuw dak, extra klaslokalen en buitenklassen: Diestse gemeentescholen krijgen opknapbeurt na overstap naar GO!"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-24",
-   "onderwerp": "Leerlingen GO! atheneum Geraardsbergen winnen wedstrijd van Belgische marine in Zeebrugge",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.11pqxAamq",
-     "titel": "Leerlingen GO! atheneum Geraardsbergen winnen wedstrijd van Belgische marine in Zeebrugge"
     }
    ]
   }
