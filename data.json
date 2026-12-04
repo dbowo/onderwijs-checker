@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T06:10:41+00:00",
+ "bijgewerkt": "2026-12-04T09:21:27+00:00",
  "artikels": [
   {
    "site": "VRT NWS",
@@ -41,6 +41,12 @@
    "site": "GVA",
    "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen",
    "url": "https://www.gva.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165513192.html",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "HLN",
+   "titel": "Bachelors worden gebundeld: voortaan in elke regio maar één hogeschool per opleiding",
+   "url": "https://www.hln.be/binnenland/bachelors-worden-gebundeld-voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding~afec83a4/",
    "datum": "2026-12-04"
   },
   {
@@ -364,6 +370,11 @@
      "site": "GVA",
      "url": "https://www.gva.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530015.html",
      "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
+    },
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/bachelors-worden-gebundeld-voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding~afec83a4/",
+     "titel": "Bachelors worden gebundeld: voortaan in elke regio maar één hogeschool per opleiding"
     },
     {
      "site": "Nieuwsblad",
