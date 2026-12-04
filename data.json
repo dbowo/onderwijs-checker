@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-04T09:21:27+00:00",
+ "bijgewerkt": "2026-12-04T12:14:37+00:00",
  "artikels": [
   {
    "site": "VRT NWS",
@@ -47,6 +47,12 @@
    "site": "HLN",
    "titel": "Bachelors worden gebundeld: voortaan in elke regio maar één hogeschool per opleiding",
    "url": "https://www.hln.be/binnenland/bachelors-worden-gebundeld-voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding~afec83a4/",
+   "datum": "2026-12-04"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen",
+   "url": "https://vrtnws.be/p.8ep6Z3wva",
    "datum": "2026-12-04"
   },
   {
@@ -422,6 +428,17 @@
    ]
   },
   {
+   "datum": "2026-12-04",
+   "onderwerp": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.8ep6Z3wva",
+     "titel": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-03",
    "onderwerp": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
    "links": [
@@ -632,22 +649,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.ew4L1nO3q",
      "titel": "Met verkoop Godelieveschool en lening wil Tielt Vlaamse besparing opvangen: \"Geen projecten schrappen\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-25",
-   "onderwerp": "School schakelt rest van de week over op afstandsonderwijs door tuchtproblemen: “Lesgeven zit er niet meer in”",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/school-schakelt-rest-van-de-week-over-op-afstandsonderwijs-door-tuchtproblemen-lesgeven-zit-er-niet-meer-in/165071229.html",
-     "titel": "School schakelt rest van de week over op afstandsonderwijs door tuchtproblemen: “Lesgeven zit er niet meer in”"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/school-schakelt-rest-van-de-week-over-op-afstandsonderwijs-door-tuchtproblemen-lesgeven-zit-er-niet-meer-in/165069421.html",
-     "titel": "School schakelt rest van de week over op afstandsonderwijs door tuchtproblemen: “Lesgeven zit er niet meer in”"
     }
    ]
   }
