@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-05T09:01:24+00:00",
+ "bijgewerkt": "2026-12-05T11:58:58+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
+   "url": "https://vrtnws.be/p.LNW6VRQxv",
+   "datum": "2026-12-05"
+  },
   {
    "site": "VRT NWS",
    "titel": "Vertrouwensbreuk tussen leerkrachten en directie middelbare school Don Bosco in Genk: personeel vraagt strenger tuchtbeleid",
@@ -364,6 +370,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-05",
+   "onderwerp": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.LNW6VRQxv",
+     "titel": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-04",
    "onderwerp": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
    "links": [
@@ -644,17 +661,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.Ovk5mB1eZ",
      "titel": "\"Een stap achteruit in beschaving\": Demir wil strenger optreden tegen minder tolerantie voor holebi's in onderwijs"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-26",
-   "onderwerp": "Met verkoop Godelieveschool en lening wil Tielt Vlaamse besparing opvangen: \"Geen projecten schrappen\"",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.ew4L1nO3q",
-     "titel": "Met verkoop Godelieveschool en lening wil Tielt Vlaamse besparing opvangen: \"Geen projecten schrappen\""
     }
    ]
   }
