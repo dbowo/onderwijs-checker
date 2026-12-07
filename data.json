@@ -1,10 +1,16 @@
 {
- "bijgewerkt": "2026-12-07T12:10:06+00:00",
+ "bijgewerkt": "2026-12-07T15:17:27+00:00",
  "artikels": [
   {
    "site": "HLN",
    "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
    "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
+   "datum": "2026-12-07"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'",
+   "url": "https://vrtnws.be/p.jGkyYDADK",
    "datum": "2026-12-07"
   },
   {
@@ -387,6 +393,17 @@
    ]
   },
   {
+   "datum": "2026-12-07",
+   "onderwerp": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.jGkyYDADK",
+     "titel": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "onderwerp": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
    "links": [
@@ -651,22 +668,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/onderwijs/de-leider-die-zijn-soldaatjes-vooruitstuurt-dat-moment-blijft-op-mijn-netvlies-gebrand-schooldirecteurs-over-moeilijke-strijd-tegen-pesten/165151037.html",
      "titel": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "onderwerp": "Schooldirecteurs kijken met grote ogen naar uit de hand gelopen pesterijen in Genkse school: “Soms blijkt het slachtoffer de pester te zijn”",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/schooldirecteurs-kijken-met-grote-ogen-naar-uit-de-hand-gelopen-pesterijen-in-genkse-school-soms-blijkt-het-slachtoffer-de-pester-te-zijn/165174410.html",
-     "titel": "Schooldirecteurs kijken met grote ogen naar uit de hand gelopen pesterijen in Genkse school: “Soms blijkt het slachtoffer de pester te zijn”"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/onderwijs/schooldirecteurs-kijken-met-grote-ogen-naar-uit-de-hand-gelopen-pesterijen-in-genkse-school-soms-blijkt-het-slachtoffer-de-pester-te-zijn/165151037.html",
-     "titel": "Schooldirecteurs kijken met grote ogen naar uit de hand gelopen pesterijen in Genkse school: “Soms blijkt het slachtoffer de pester te zijn”"
     }
    ]
   }
