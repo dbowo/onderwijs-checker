@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-07T09:38:38+00:00",
+ "bijgewerkt": "2026-12-07T12:10:06+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
+   "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
+   "datum": "2026-12-07"
+  },
   {
    "site": "VRT NWS",
    "titel": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
@@ -370,6 +376,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-07",
+   "onderwerp": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
+     "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-05",
    "onderwerp": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
    "links": [
@@ -650,17 +667,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/onderwijs/schooldirecteurs-kijken-met-grote-ogen-naar-uit-de-hand-gelopen-pesterijen-in-genkse-school-soms-blijkt-het-slachtoffer-de-pester-te-zijn/165151037.html",
      "titel": "Schooldirecteurs kijken met grote ogen naar uit de hand gelopen pesterijen in Genkse school: “Soms blijkt het slachtoffer de pester te zijn”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "onderwerp": "\"Een stap achteruit in beschaving\": Demir wil strenger optreden tegen minder tolerantie voor holebi's in onderwijs",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.Ovk5mB1eZ",
-     "titel": "\"Een stap achteruit in beschaving\": Demir wil strenger optreden tegen minder tolerantie voor holebi's in onderwijs"
     }
    ]
   }
