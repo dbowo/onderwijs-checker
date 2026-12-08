@@ -1,6 +1,18 @@
 {
- "bijgewerkt": "2026-12-07T21:07:08+00:00",
+ "bijgewerkt": "2026-12-08T06:09:53+00:00",
  "artikels": [
+  {
+   "site": "Nieuwsblad",
+   "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
+   "url": "https://www.nieuwsblad.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699659.html",
+   "datum": "2026-12-08"
+  },
+  {
+   "site": "GVA",
+   "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
+   "url": "https://www.gva.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699664.html",
+   "datum": "2026-12-08"
+  },
   {
    "site": "HLN",
    "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
@@ -382,6 +394,22 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-08",
+   "onderwerp": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699664.html",
+     "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699659.html",
+     "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "onderwerp": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
    "links": [
@@ -652,22 +680,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.JN4Q6m7KZ",
      "titel": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-27",
-   "onderwerp": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/de-leider-die-zijn-soldaatjes-vooruitstuurt-dat-moment-blijft-op-mijn-netvlies-gebrand-schooldirecteurs-over-moeilijke-strijd-tegen-pesten/165174410.html",
-     "titel": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/onderwijs/de-leider-die-zijn-soldaatjes-vooruitstuurt-dat-moment-blijft-op-mijn-netvlies-gebrand-schooldirecteurs-over-moeilijke-strijd-tegen-pesten/165151037.html",
-     "titel": "“De leider die zijn soldaatjes vooruitstuurt: dat moment blijft op mijn netvlies gebrand”: schooldirecteurs over moeilijke strijd tegen pesten"
     }
    ]
   }
