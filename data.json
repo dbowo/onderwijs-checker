@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-09T15:50:22+00:00",
+ "bijgewerkt": "2026-12-09T18:27:48+00:00",
  "artikels": [
   {
    "site": "Nieuwsblad",
@@ -23,6 +23,18 @@
    "site": "GVA",
    "titel": "Leerkracht Hadija Amajoud verliest definitief haar job omdat ze hoofddoek in klas wil blijven dragen",
    "url": "https://www.gva.be/binnenland/leerkracht-hadija-amajoud-verliest-definitief-haar-job-omdat-ze-hoofddoek-in-klas-wil-blijven-dragen/165803467.html",
+   "datum": "2026-12-09"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Provincie verkoopt kappersschool Oudenaarde voor 300.000 euro onder de geschatte waarde",
+   "url": "https://vrtnws.be/p.3Bwwjn6Nb",
+   "datum": "2026-12-09"
+  },
+  {
+   "site": "HLN",
+   "titel": "Hogeschool PXL schiet Don Bosco Genk te hulp: lectoren springen bij om lerarentekort op te vangen",
+   "url": "https://www.hln.be/genk/hogeschool-pxl-schiet-don-bosco-genk-te-hulp-lectoren-springen-bij-om-lerarentekort-op-te-vangen~a401b133/",
    "datum": "2026-12-09"
   },
   {
@@ -434,6 +446,28 @@
    ]
   },
   {
+   "datum": "2026-12-09",
+   "onderwerp": "Hogeschool PXL schiet Don Bosco Genk te hulp: lectoren springen bij om lerarentekort op te vangen",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/genk/hogeschool-pxl-schiet-don-bosco-genk-te-hulp-lectoren-springen-bij-om-lerarentekort-op-te-vangen~a401b133/",
+     "titel": "Hogeschool PXL schiet Don Bosco Genk te hulp: lectoren springen bij om lerarentekort op te vangen"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-09",
+   "onderwerp": "Provincie verkoopt kappersschool Oudenaarde voor 300.000 euro onder de geschatte waarde",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.3Bwwjn6Nb",
+     "titel": "Provincie verkoopt kappersschool Oudenaarde voor 300.000 euro onder de geschatte waarde"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-07",
    "onderwerp": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
    "links": [
@@ -682,28 +716,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165354685.html",
      "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "onderwerp": "Vieze geur in het kapsel door gebakken frietjes of koeienstal? Deze studenten scoren met haarspray: “25 euro voor een flesje, maar het zijn de laatste”",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/roeselare/vieze-geur-in-het-kapsel-door-gebakken-frietjes-of-koeienstal-deze-studenten-scoren-met-haarspray-25-euro-voor-een-flesje-maar-het-zijn-de-laatste~a6cd6b50/",
-     "titel": "Vieze geur in het kapsel door gebakken frietjes of koeienstal? Deze studenten scoren met haarspray: “25 euro voor een flesje, maar het zijn de laatste”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-11-30",
-   "onderwerp": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\"",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.JN4Q6m7KZ",
-     "titel": "Lessen bij Don Bosco in Genk hervat na sluiting door agressie: \"Waren de controle kwijt\""
     }
    ]
   }
