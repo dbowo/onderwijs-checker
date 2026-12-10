@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-10T12:42:30+00:00",
+ "bijgewerkt": "2026-12-10T15:55:46+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -17,6 +17,12 @@
    "site": "GVA",
    "titel": "Leerkrachten secundair steunen nieuwe minimumdoelen, maar waarschuwen voor werklast",
    "url": "https://www.gva.be/binnenland/leerkrachten-secundair-steunen-nieuwe-minimumdoelen-maar-waarschuwen-voor-werklast/165908446.html",
+   "datum": "2026-12-10"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Mee op inspectiebezoek in de Hasseltse gevangenis: \"Hoe de toestand hier aanhoudt, is België onwaardig\"",
+   "url": "https://vrtnws.be/p.GvoowYxVe",
    "datum": "2026-12-10"
   },
   {
@@ -475,6 +481,17 @@
    ]
   },
   {
+   "datum": "2026-12-10",
+   "onderwerp": "Mee op inspectiebezoek in de Hasseltse gevangenis: \"Hoe de toestand hier aanhoudt, is België onwaardig\"",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.GvoowYxVe",
+     "titel": "Mee op inspectiebezoek in de Hasseltse gevangenis: \"Hoe de toestand hier aanhoudt, is België onwaardig\""
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "onderwerp": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
    "links": [
@@ -703,27 +720,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/onderwijs/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350452.html",
      "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "onderwerp": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350373.html",
-     "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's"
-    },
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/inspectie-van-financien-heeft-vragen-bij-aankoop-van-elf-extra-f-35s~a0418294/",
-     "titel": "Inspectie van Financiën heeft vragen bij aankoop van elf extra F-35’s"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/politiek/inspectie-van-financien-heeft-vragen-bij-aankoop-elf-extra-f-35s/165350364.html",
-     "titel": "Inspectie van Financiën heeft vragen bij aankoop elf extra F-35's"
     }
    ]
   }
