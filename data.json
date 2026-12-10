@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-09T21:17:01+00:00",
+ "bijgewerkt": "2026-12-10T06:55:41+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "“Ik heb jammer genoeg op school niet geleerd hoe je met dit soort situaties moet omgaan”: onze reporter zag een pakkende terugkeer van Kids With Buns na storm rond Amber",
+   "url": "https://www.hln.be/binnenland/ik-heb-jammer-genoeg-op-school-niet-geleerd-hoe-je-met-dit-soort-situaties-moet-omgaan-onze-reporter-zag-een-pakkende-terugkeer-van-kids-with-buns-na-storm-rond-amber~ac55847b/",
+   "datum": "2026-12-10"
+  },
   {
    "site": "Nieuwsblad",
    "titel": "Leerkracht Hadija Amajoud definitief ontslagen voor dragen hoofddoek",
@@ -430,6 +436,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-10",
+   "onderwerp": "“Ik heb jammer genoeg op school niet geleerd hoe je met dit soort situaties moet omgaan”: onze reporter zag een pakkende terugkeer van Kids With Buns na storm rond Amber",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/ik-heb-jammer-genoeg-op-school-niet-geleerd-hoe-je-met-dit-soort-situaties-moet-omgaan-onze-reporter-zag-een-pakkende-terugkeer-van-kids-with-buns-na-storm-rond-amber~ac55847b/",
+     "titel": "“Ik heb jammer genoeg op school niet geleerd hoe je met dit soort situaties moet omgaan”: onze reporter zag een pakkende terugkeer van Kids With Buns na storm rond Amber"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-09",
    "onderwerp": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
    "links": [
@@ -700,22 +717,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.lObaEZ55o",
      "titel": "School in Aarschot discrimineerde leerlinge door haar niet mee te nemen op driedaagse natuurtocht, oordeelt Mensenrechteninstituut"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "onderwerp": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165381290.html",
-     "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/sint-jozefscollege-op-de-vingers-getikt-na-discriminatie-van-leerlinge-op-schooluitstap-we-erkennen-onze-fout/165354685.html",
-     "titel": "Sint-Jozefscollege op de vingers getikt na discriminatie van leerlinge op schooluitstap: “We erkennen onze fout”"
     }
    ]
   }
