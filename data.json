@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-11T09:57:10+00:00",
+ "bijgewerkt": "2026-12-11T12:35:13+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
+   "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
+   "datum": "2026-12-11"
+  },
   {
    "site": "HLN",
    "titel": "“Ik heb jammer genoeg op school niet geleerd hoe je met dit soort situaties moet omgaan”: onze reporter zag een pakkende terugkeer van Kids With Buns na storm rond Amber",
@@ -454,6 +460,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-11",
+   "onderwerp": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
+     "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-10",
    "onderwerp": "Leerkrachten secundair steunen nieuwe minimumdoelen, maar waarschuwen voor werklast",
    "links": [
@@ -699,27 +716,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.w70aRanpE",
      "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-01",
-   "onderwerp": "Twee extra scholen mogen richting Defensie en Veiligheid geven",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350487.html",
-     "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven"
-    },
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/onderwijs/twee-extra-vlaamse-scholen-mogen-studierichting-defensie-en-veiligheid-geven~a085b20a/",
-     "titel": "Twee extra Vlaamse scholen mogen studierichting Defensie en Veiligheid geven"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/onderwijs/twee-extra-scholen-mogen-richting-defensie-en-veiligheid-geven/165350452.html",
-     "titel": "Twee extra scholen mogen richting Defensie en Veiligheid geven"
     }
    ]
   }
