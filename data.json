@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11T18:31:10+00:00",
+ "bijgewerkt": "2026-12-11T21:19:22+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -47,6 +47,24 @@
    "site": "GVA",
    "titel": "Onderwijsminister Zuhal Demir verdedigt haar ‘onderwijspact’: “Ik verzet mij tegen idee dat leerkrachten lui zijn”",
    "url": "https://www.gva.be/binnenland/onderwijsminister-zuhal-demir-verdedigt-haar-onderwijspact-ik-verzet-mij-tegen-idee-dat-leerkrachten-lui-zijn/166033713.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "HLN",
+   "titel": "Minister Demir wil opnieuw tuchtmeesters op scholen: “Leerlingen hebben grenzen nodig”",
+   "url": "https://www.hln.be/onderwijs/minister-demir-wil-opnieuw-tuchtmeesters-op-scholen-leerlingen-hebben-grenzen-nodig~a76f9465/",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Zuhal Demir verdedigt haar ‘onderwijspact’: “Te zot voor woorden dat onze kleuterklassen zo groot zijn als vandaag”",
+   "url": "https://www.nieuwsblad.be/onderwijs/zuhal-demir-verdedigt-haar-onderwijspact-te-zot-voor-woorden-dat-onze-kleuterklassen-zo-groot-zijn-als-vandaag/165920660.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "GVA",
+   "titel": "Zuhal Demir verdedigt haar ‘onderwijspact’: “Te zot voor woorden dat onze kleuterklassen zo groot zijn als vandaag”",
+   "url": "https://www.gva.be/binnenland/zuhal-demir-verdedigt-haar-onderwijspact-te-zot-voor-woorden-dat-onze-kleuterklassen-zo-groot-zijn-als-vandaag/166033713.html",
    "datum": "2026-12-11"
   },
   {
@@ -530,6 +548,11 @@
      "site": "GVA",
      "url": "https://www.gva.be/binnenland/onderwijsminister-zuhal-demir-verdedigt-haar-onderwijspact-ik-verzet-mij-tegen-idee-dat-leerkrachten-lui-zijn/166033713.html",
      "titel": "Onderwijsminister Zuhal Demir verdedigt haar ‘onderwijspact’: “Ik verzet mij tegen idee dat leerkrachten lui zijn”"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/zuhal-demir-verdedigt-haar-onderwijspact-te-zot-voor-woorden-dat-onze-kleuterklassen-zo-groot-zijn-als-vandaag/165920660.html",
+     "titel": "Zuhal Demir verdedigt haar ‘onderwijspact’: “Te zot voor woorden dat onze kleuterklassen zo groot zijn als vandaag”"
     }
    ]
   },
@@ -552,6 +575,17 @@
      "site": "HLN",
      "url": "https://www.hln.be/binnenland/onderwijsveld-en-minister-demir-stellen-pact-met-182-maatregelen-voor-van-connectleerkracht-tot-minder-financieringspotjes~a012b977/",
      "titel": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-11",
+   "onderwerp": "Minister Demir wil opnieuw tuchtmeesters op scholen: “Leerlingen hebben grenzen nodig”",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/onderwijs/minister-demir-wil-opnieuw-tuchtmeesters-op-scholen-leerlingen-hebben-grenzen-nodig~a76f9465/",
+     "titel": "Minister Demir wil opnieuw tuchtmeesters op scholen: “Leerlingen hebben grenzen nodig”"
     }
    ]
   },
@@ -742,17 +776,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.Nv3y1pye1",
      "titel": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.8ep6Z3wva",
-     "titel": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen"
     }
    ]
   }
