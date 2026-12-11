@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-11T15:45:46+00:00",
+ "bijgewerkt": "2026-12-11T18:31:10+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -29,6 +29,24 @@
    "site": "GVA",
    "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
    "url": "https://www.gva.be/binnenland/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/166016132.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "HLN",
+   "titel": "Kleinere kleuterklasjes en leerkrachten secundair tot 2 uur langer op school: dit betekent het langverwachte Onderwijspact",
+   "url": "https://www.hln.be/binnenland/kleinere-kleuterklasjes-en-leerkrachten-secundair-tot-2-uur-langer-op-school-dit-betekent-het-langverwachte-onderwijspact~a0f65042/",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "HLN",
+   "titel": "Minister Zuhal Demir en onderwijsveld stellen pact met 182 maatregelen voor: “Onderwijspact moet onderwijs beter organiseren”",
+   "url": "https://www.hln.be/binnenland/minister-zuhal-demir-en-onderwijsveld-stellen-pact-met-182-maatregelen-voor-onderwijspact-moet-onderwijs-beter-organiseren~a012b977/",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "GVA",
+   "titel": "Onderwijsminister Zuhal Demir verdedigt haar ‘onderwijspact’: “Ik verzet mij tegen idee dat leerkrachten lui zijn”",
+   "url": "https://www.gva.be/binnenland/onderwijsminister-zuhal-demir-verdedigt-haar-onderwijspact-ik-verzet-mij-tegen-idee-dat-leerkrachten-lui-zijn/166033713.html",
    "datum": "2026-12-11"
   },
   {
@@ -493,9 +511,25 @@
      "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school"
     },
     {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/kleinere-kleuterklasjes-en-leerkrachten-secundair-tot-2-uur-langer-op-school-dit-betekent-het-langverwachte-onderwijspact~a0f65042/",
+     "titel": "Kleinere kleuterklasjes en leerkrachten secundair tot 2 uur langer op school: dit betekent het langverwachte Onderwijspact"
+    },
+    {
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/onderwijs/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/165986981.html",
      "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-11",
+   "onderwerp": "Onderwijsminister Zuhal Demir verdedigt haar ‘onderwijspact’: “Ik verzet mij tegen idee dat leerkrachten lui zijn”",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/onderwijsminister-zuhal-demir-verdedigt-haar-onderwijspact-ik-verzet-mij-tegen-idee-dat-leerkrachten-lui-zijn/166033713.html",
+     "titel": "Onderwijsminister Zuhal Demir verdedigt haar ‘onderwijspact’: “Ik verzet mij tegen idee dat leerkrachten lui zijn”"
     }
    ]
   },
@@ -719,27 +753,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.8ep6Z3wva",
      "titel": "Vlaamse hogescholen schrappen opleidingen: nog maar 1 opleiding per stad bij weinig inschrijvingen"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-03",
-   "onderwerp": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467161.html",
-     "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies"
-    },
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/onderwijs/akkoord-over-lerarenloopbaanpact-na-jaren-onderhandelen-in-zicht~a4d66e49/",
-     "titel": "Akkoord over lerarenloopbaanpact na jaren onderhandelen in zicht"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467117.html",
-     "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies"
     }
    ]
   }
