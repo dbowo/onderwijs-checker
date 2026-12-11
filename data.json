@@ -1,10 +1,34 @@
 {
- "bijgewerkt": "2026-12-11T12:35:13+00:00",
+ "bijgewerkt": "2026-12-11T15:45:46+00:00",
  "artikels": [
   {
    "site": "HLN",
    "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
    "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen",
+   "url": "https://vrtnws.be/p.11p4PkBoq",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "HLN",
+   "titel": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes",
+   "url": "https://www.hln.be/binnenland/onderwijsveld-en-minister-demir-stellen-pact-met-182-maatregelen-voor-van-connectleerkracht-tot-minder-financieringspotjes~a012b977/",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
+   "url": "https://www.nieuwsblad.be/onderwijs/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/165986981.html",
+   "datum": "2026-12-11"
+  },
+  {
+   "site": "GVA",
+   "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
+   "url": "https://www.gva.be/binnenland/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/166016132.html",
    "datum": "2026-12-11"
   },
   {
@@ -461,12 +485,50 @@
  "onderwerpen": [
   {
    "datum": "2026-12-11",
+   "onderwerp": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/166016132.html",
+     "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/dit-staat-er-in-historisch-onderwijspact-van-demir-kleinere-kleuterklassen-en-leerkrachten-twee-uur-extra-op-school/165986981.html",
+     "titel": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-11",
    "onderwerp": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
    "links": [
     {
      "site": "HLN",
      "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
      "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-11",
+   "onderwerp": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/onderwijsveld-en-minister-demir-stellen-pact-met-182-maatregelen-voor-van-connectleerkracht-tot-minder-financieringspotjes~a012b977/",
+     "titel": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-11",
+   "onderwerp": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.11p4PkBoq",
+     "titel": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen"
     }
    ]
   },
@@ -678,44 +740,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/akkoord-over-het-lerarenloopbaanpact-na-twintig-jaar-eindelijk-in-zicht-volledige-opdracht-voor-starters-en-meer-vrijheid-voor-directies/165467117.html",
      "titel": "Akkoord over het lerarenloopbaanpact na twintig jaar eindelijk in zicht: volledige opdracht voor starters en meer vrijheid voor directies"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-03",
-   "onderwerp": "Leerkrachten Don Bosco Genk zeggen vertrouwen op in directie na extreem pestgedrag, school stelt crisismanager aan",
-   "links": [
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/leerkrachten-don-bosco-genk-zeggen-vertrouwen-op-in-directie-na-extreem-pestgedrag-school-stelt-crisismanager-aan/165507523.html",
-     "titel": "Leerkrachten Don Bosco Genk zeggen vertrouwen op in directie na extreem pestgedrag, school stelt crisismanager aan"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "onderwerp": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165404602.html",
-     "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/hier-leren-de-redders-van-morgen-de-stiel-gewoon-op-school-we-hopen-dat-er-nog-scholen-intekenen/165359330.html",
-     "titel": "Hier leren de redders van morgen de stiel gewoon op school: “We hopen dat er nog scholen intekenen”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-02",
-   "onderwerp": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.w70aRanpE",
-     "titel": "Leraars wiskunde, Nederlands en Frans te kort, maar jonge studenten worden liever leerkracht LO"
     }
    ]
   }
