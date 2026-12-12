@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-11T21:19:22+00:00",
+ "bijgewerkt": "2026-12-12T06:38:01+00:00",
  "artikels": [
+  {
+   "site": "Nieuwsblad",
+   "titel": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”",
+   "url": "https://www.nieuwsblad.be/onderwijs/onze-onderwijsexpert-analyseert-het-onderwijspact-van-demir-enkele-kansen-gemist-maar-er-zijn-fundamentele-bakens-verzet/165921055.html",
+   "datum": "2026-12-12"
+  },
   {
    "site": "HLN",
    "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
@@ -520,6 +526,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-12",
+   "onderwerp": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”",
+   "links": [
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/onze-onderwijsexpert-analyseert-het-onderwijspact-van-demir-enkele-kansen-gemist-maar-er-zijn-fundamentele-bakens-verzet/165921055.html",
+     "titel": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-11",
    "onderwerp": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
    "links": [
@@ -765,17 +782,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165352426.html",
      "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\"",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.Nv3y1pye1",
-     "titel": "Vraag naar cybersecurity-specialisten in Vlaanderen stijgt fors: \"Onderwijsinstellingen en bedrijven moeten nauwer samenwerken\""
     }
    ]
   }
