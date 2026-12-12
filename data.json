@@ -1,10 +1,16 @@
 {
- "bijgewerkt": "2026-12-12T06:38:01+00:00",
+ "bijgewerkt": "2026-12-12T09:32:55+00:00",
  "artikels": [
   {
    "site": "Nieuwsblad",
    "titel": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”",
    "url": "https://www.nieuwsblad.be/onderwijs/onze-onderwijsexpert-analyseert-het-onderwijspact-van-demir-enkele-kansen-gemist-maar-er-zijn-fundamentele-bakens-verzet/165921055.html",
+   "datum": "2026-12-12"
+  },
+  {
+   "site": "HLN",
+   "titel": "Overal lof voor Zuhal Demir (N-VA) na onderwijspact: “De Wever kan er iets van leren”",
+   "url": "https://www.hln.be/binnenland/overal-lof-voor-zuhal-demir-n-va-na-onderwijspact-de-wever-kan-er-iets-van-leren~a9e4e16c/",
    "datum": "2026-12-12"
   },
   {
@@ -527,6 +533,17 @@
  "onderwerpen": [
   {
    "datum": "2026-12-12",
+   "onderwerp": "Overal lof voor Zuhal Demir (N-VA) na onderwijspact: “De Wever kan er iets van leren”",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/overal-lof-voor-zuhal-demir-n-va-na-onderwijspact-de-wever-kan-er-iets-van-leren~a9e4e16c/",
+     "titel": "Overal lof voor Zuhal Demir (N-VA) na onderwijspact: “De Wever kan er iets van leren”"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-12",
    "onderwerp": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”",
    "links": [
     {
@@ -766,22 +783,6 @@
      "site": "GVA",
      "url": "https://www.gva.be/binnenland/minister-demir-wil-volle-klassen-maar-busregeling-de-lijn-gaat-al-in-vakantiemodus/165151358.html",
      "titel": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165513192.html",
-     "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/miljoenen-subsidies-per-jaar-maar-nauwelijks-controle-zorginspectie-kritisch-over-overkop-huizen/165352426.html",
-     "titel": "Miljoenen subsidies per jaar, maar nauwelijks controle: Zorginspectie kritisch over Overkop-huizen"
     }
    ]
   }
