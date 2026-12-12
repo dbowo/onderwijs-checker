@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T18:09:28+00:00",
+ "bijgewerkt": "2026-12-12T21:16:01+00:00",
  "artikels": [
   {
    "site": "Nieuwsblad",
@@ -17,6 +17,12 @@
    "site": "HLN",
    "titel": "Zuhal Demir (N-VA) krijgt overal lof voor onderwijspact: “De Wever kan er iets van leren”",
    "url": "https://www.hln.be/binnenland/zuhal-demir-n-va-krijgt-overal-lof-voor-onderwijspact-de-wever-kan-er-iets-van-leren~a9e4e16c/",
+   "datum": "2026-12-12"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Onze onderwijsexpert over het ‘onderwijspact’ van Demir: “Ze maakte de inschatting dat ze die doos van Pandora niet kon openen”",
+   "url": "https://www.nieuwsblad.be/onderwijs/onze-onderwijsexpert-over-het-onderwijspact-van-demir-ze-maakte-de-inschatting-dat-ze-die-doos-van-pandora-niet-kon-openen/165921055.html",
    "datum": "2026-12-12"
   },
   {
@@ -560,6 +566,17 @@
    ]
   },
   {
+   "datum": "2026-12-12",
+   "onderwerp": "Onze onderwijsexpert over het ‘onderwijspact’ van Demir: “Ze maakte de inschatting dat ze die doos van Pandora niet kon openen”",
+   "links": [
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/onze-onderwijsexpert-over-het-onderwijspact-van-demir-ze-maakte-de-inschatting-dat-ze-die-doos-van-pandora-niet-kon-openen/165921055.html",
+     "titel": "Onze onderwijsexpert over het ‘onderwijspact’ van Demir: “Ze maakte de inschatting dat ze die doos van Pandora niet kon openen”"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-11",
    "onderwerp": "Dit staat er in ‘historisch’ onderwijspact van Demir: kleinere kleuterklassen en leerkrachten twee uur extra op school",
    "links": [
@@ -778,17 +795,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530003.html",
      "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/minister-demir-wil-volle-klassen-maar-busregeling-de-lijn-gaat-al-in-vakantiemodus/165151358.html",
-     "titel": "Minister Demir wil volle klassen, maar busregeling De Lijn gaat al in vakantiemodus"
     }
    ]
   }
