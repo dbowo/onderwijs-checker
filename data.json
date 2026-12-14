@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-14T12:52:17+00:00",
+ "bijgewerkt": "2026-12-14T15:59:23+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
+   "url": "https://vrtnws.be/p.mRJ831oOk",
+   "datum": "2026-12-14"
+  },
   {
    "site": "Nieuwsblad",
    "titel": "Onze onderwijsexpert analyseert het ‘onderwijspact’ van Demir: “Enkele kansen gemist, maar er zijn fundamentele bakens verzet”",
@@ -544,6 +550,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-14",
+   "onderwerp": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.mRJ831oOk",
+     "titel": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\""
+    }
+   ]
+  },
+  {
    "datum": "2026-12-12",
    "onderwerp": "Overal lof voor Zuhal Demir (N-VA) na onderwijspact: “De Wever kan er iets van leren”",
    "links": [
@@ -774,27 +791,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.BlY9kP4eG",
      "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Voortaan in elke regio maar één hogeschool per opleiding",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530015.html",
-     "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
-    },
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/bachelors-worden-gebundeld-voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding~afec83a4/",
-     "titel": "Bachelors worden gebundeld: voortaan in elke regio maar één hogeschool per opleiding"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/voortaan-in-elke-regio-maar-een-hogeschool-per-opleiding/165530003.html",
-     "titel": "Voortaan in elke regio maar één hogeschool per opleiding"
     }
    ]
   }
