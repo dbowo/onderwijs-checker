@@ -1,10 +1,22 @@
 {
- "bijgewerkt": "2026-12-15T12:40:03+00:00",
+ "bijgewerkt": "2026-12-15T15:47:52+00:00",
  "artikels": [
   {
    "site": "HLN",
    "titel": "Met de klas naar een pretpark? Het kan nog, maar alleen als de uitstap een lesdoel dient",
    "url": "https://www.hln.be/binnenland/met-de-klas-naar-een-pretpark-het-kan-nog-maar-alleen-als-de-uitstap-een-lesdoel-dient~a36678cd/",
+   "datum": "2026-12-15"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Minister Beenders start in Sint-Truiden schooltournee: debat over hoe mannen vrouwen veiliger kunnen laten voelen",
+   "url": "https://vrtnws.be/p.LNWRxEwDv",
+   "datum": "2026-12-15"
+  },
+  {
+   "site": "HLN",
+   "titel": "Waarom veel Vlaamse ouders nu al de zomervakantie van 2027 plannen: “Vooral voor moeders is het negen weken puzzelwerk”",
+   "url": "https://www.hln.be/binnenland/waarom-veel-vlaamse-ouders-nu-al-de-zomervakantie-van-2027-plannen-vooral-voor-moeders-is-het-negen-weken-puzzelwerk~a5307321/",
    "datum": "2026-12-15"
   },
   {
@@ -567,6 +579,28 @@
    ]
   },
   {
+   "datum": "2026-12-15",
+   "onderwerp": "Waarom veel Vlaamse ouders nu al de zomervakantie van 2027 plannen: “Vooral voor moeders is het negen weken puzzelwerk”",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/waarom-veel-vlaamse-ouders-nu-al-de-zomervakantie-van-2027-plannen-vooral-voor-moeders-is-het-negen-weken-puzzelwerk~a5307321/",
+     "titel": "Waarom veel Vlaamse ouders nu al de zomervakantie van 2027 plannen: “Vooral voor moeders is het negen weken puzzelwerk”"
+    }
+   ]
+  },
+  {
+   "datum": "2026-12-15",
+   "onderwerp": "Minister Beenders start in Sint-Truiden schooltournee: debat over hoe mannen vrouwen veiliger kunnen laten voelen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.LNWRxEwDv",
+     "titel": "Minister Beenders start in Sint-Truiden schooltournee: debat over hoe mannen vrouwen veiliger kunnen laten voelen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "onderwerp": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
    "links": [
@@ -775,28 +809,6 @@
      "site": "HLN",
      "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
      "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "onderwerp": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.jGkyYDADK",
-     "titel": "Minder uren in de studie, meer vrijheid voor directies: dit weten we al over het 'onderwijspact'"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-05",
-   "onderwerp": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.LNW6VRQxv",
-     "titel": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen"
     }
    ]
   }
