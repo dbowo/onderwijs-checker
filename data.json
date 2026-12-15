@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-15T15:47:52+00:00",
+ "bijgewerkt": "2026-12-15T18:27:47+00:00",
  "artikels": [
   {
    "site": "HLN",
@@ -17,6 +17,12 @@
    "site": "HLN",
    "titel": "Waarom veel Vlaamse ouders nu al de zomervakantie van 2027 plannen: “Vooral voor moeders is het negen weken puzzelwerk”",
    "url": "https://www.hln.be/binnenland/waarom-veel-vlaamse-ouders-nu-al-de-zomervakantie-van-2027-plannen-vooral-voor-moeders-is-het-negen-weken-puzzelwerk~a5307321/",
+   "datum": "2026-12-15"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Beringen behoudt investering in nieuwe gebouwen en scholen: verloren Vlaams geld opgevangen met extra opbrengst uit personenbelasting en opcentiemen",
+   "url": "https://vrtnws.be/p.JN4onpw0a",
    "datum": "2026-12-15"
   },
   {
@@ -601,6 +607,17 @@
    ]
   },
   {
+   "datum": "2026-12-15",
+   "onderwerp": "Beringen behoudt investering in nieuwe gebouwen en scholen: verloren Vlaams geld opgevangen met extra opbrengst uit personenbelasting en opcentiemen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.JN4onpw0a",
+     "titel": "Beringen behoudt investering in nieuwe gebouwen en scholen: verloren Vlaams geld opgevangen met extra opbrengst uit personenbelasting en opcentiemen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "onderwerp": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
    "links": [
@@ -798,17 +815,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.3Bwwjn6Nb",
      "titel": "Provincie verkoopt kappersschool Oudenaarde voor 300.000 euro onder de geschatte waarde"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-07",
-   "onderwerp": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/demir-bereikt-langverwacht-akkoord-over-lerarenberoep-meer-flexibiliteit-voor-schoolbesturen-vaste-benoeming-blijft-bestaan~a4d66e49/",
-     "titel": "Demir bereikt langverwacht akkoord over lerarenberoep: meer flexibiliteit voor schoolbesturen, vaste benoeming blijft bestaan"
     }
    ]
   }
