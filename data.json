@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-14T21:20:33+00:00",
+ "bijgewerkt": "2026-12-15T06:47:30+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Met de klas naar een pretpark? Het kan nog, maar alleen als de uitstap een lesdoel dient",
+   "url": "https://www.hln.be/binnenland/met-de-klas-naar-een-pretpark-het-kan-nog-maar-alleen-als-de-uitstap-een-lesdoel-dient~a36678cd/",
+   "datum": "2026-12-15"
+  },
   {
    "site": "VRT NWS",
    "titel": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
@@ -550,6 +556,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-15",
+   "onderwerp": "Met de klas naar een pretpark? Het kan nog, maar alleen als de uitstap een lesdoel dient",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/met-de-klas-naar-een-pretpark-het-kan-nog-maar-alleen-als-de-uitstap-een-lesdoel-dient~a36678cd/",
+     "titel": "Met de klas naar een pretpark? Het kan nog, maar alleen als de uitstap een lesdoel dient"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-14",
    "onderwerp": "Antwerpen pakt spijbelaars en schooluitval aan met aparte medewerkers: \"Gaan aanbellen bij ouders thuis\"",
    "links": [
@@ -780,17 +797,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.LNW6VRQxv",
      "titel": "Limburgse hogescholen PXL en UCLL bekijken samen hoe hun opleidingsaanbod te stroomlijnen"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-04",
-   "onderwerp": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.BlY9kP4eG",
-     "titel": "Ernstige tekortkomingen in het tuchtbeleid bij middelbare school Don Bosco in Genk: crisisteam aangesteld"
     }
    ]
   }
