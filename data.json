@@ -1,10 +1,16 @@
 {
- "bijgewerkt": "2026-12-16T09:03:14+00:00",
+ "bijgewerkt": "2026-12-16T11:53:44+00:00",
  "artikels": [
   {
    "site": "VRT NWS",
    "titel": "Scholengroep SKOBO in Brugge schenkt geen alcohol meer op activiteiten",
    "url": "https://vrtnws.be/p.Yb5NwOx7w",
+   "datum": "2026-12-16"
+  },
+  {
+   "site": "VRT NWS",
+   "titel": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval",
+   "url": "https://vrtnws.be/p.LNWRX0R0V",
    "datum": "2026-12-16"
   },
   {
@@ -591,6 +597,17 @@
    ]
   },
   {
+   "datum": "2026-12-16",
+   "onderwerp": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.LNWRX0R0V",
+     "titel": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-15",
    "onderwerp": "Met de klas naar een pretpark? Het kan nog, maar alleen als de uitstap een lesdoel dient",
    "links": [
@@ -810,17 +827,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699659.html",
      "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-09",
-   "onderwerp": "Hogeschool PXL schiet Don Bosco Genk te hulp: lectoren springen bij om lerarentekort op te vangen",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/genk/hogeschool-pxl-schiet-don-bosco-genk-te-hulp-lectoren-springen-bij-om-lerarentekort-op-te-vangen~a401b133/",
-     "titel": "Hogeschool PXL schiet Don Bosco Genk te hulp: lectoren springen bij om lerarentekort op te vangen"
     }
    ]
   }
