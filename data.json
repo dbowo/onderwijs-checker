@@ -1,6 +1,18 @@
 {
- "bijgewerkt": "2026-12-16T20:50:10+00:00",
+ "bijgewerkt": "2026-12-17T05:50:16+00:00",
  "artikels": [
+  {
+   "site": "Nieuwsblad",
+   "titel": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg",
+   "url": "https://www.nieuwsblad.be/onderwijs/minder-lange-stage-of-in-zomervakantie-hogescholen-trekken-aan-alarmbel-over-tekort-aan-stageplaatsen-in-zorg/166252267.html",
+   "datum": "2026-12-17"
+  },
+  {
+   "site": "GVA",
+   "titel": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg",
+   "url": "https://www.gva.be/binnenland/minder-lange-stage-of-in-zomervakantie-hogescholen-trekken-aan-alarmbel-over-tekort-aan-stageplaatsen-in-zorg/166291339.html",
+   "datum": "2026-12-17"
+  },
   {
    "site": "VRT NWS",
    "titel": "Scholengroep SKOBO in Brugge schenkt geen alcohol meer op activiteiten",
@@ -586,6 +598,22 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-17",
+   "onderwerp": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/minder-lange-stage-of-in-zomervakantie-hogescholen-trekken-aan-alarmbel-over-tekort-aan-stageplaatsen-in-zorg/166291339.html",
+     "titel": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/onderwijs/minder-lange-stage-of-in-zomervakantie-hogescholen-trekken-aan-alarmbel-over-tekort-aan-stageplaatsen-in-zorg/166252267.html",
+     "titel": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-16",
    "onderwerp": "Scholengroep SKOBO in Brugge schenkt geen alcohol meer op activiteiten",
    "links": [
@@ -811,22 +839,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.GvoowYxVe",
      "titel": "Mee op inspectiebezoek in de Hasseltse gevangenis: \"Hoe de toestand hier aanhoudt, is België onwaardig\""
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-09",
-   "onderwerp": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699664.html",
-     "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/binnenland/leerkracht-amajoud-die-ontslagen-werd-wegens-haar-hoofddoek-verschijnt-vandaag-voor-kamer-van-beroep/165699659.html",
-     "titel": "Leerkracht Amajoud die ontslagen werd wegens haar hoofddoek, verschijnt vandaag voor Kamer van Beroep"
     }
    ]
   }
