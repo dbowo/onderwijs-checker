@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-17T20:47:50+00:00",
+ "bijgewerkt": "2026-12-18T11:16:56+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "Brussel trekt 1,5 miljoen euro uit voor onderzoek ULB en VUB naar AI op school",
+   "url": "https://www.hln.be/binnenland/brussel-trekt-1-5-miljoen-euro-uit-voor-onderzoek-ulb-en-vub-naar-ai-op-school~a3bbc66d/",
+   "datum": "2026-12-18"
+  },
   {
    "site": "Nieuwsblad",
    "titel": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg",
@@ -610,6 +616,22 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-18",
+   "onderwerp": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.LNWRX0R0V",
+     "titel": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval"
+    },
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/brussel-trekt-1-5-miljoen-euro-uit-voor-onderzoek-ulb-en-vub-naar-ai-op-school~a3bbc66d/",
+     "titel": "Brussel trekt 1,5 miljoen euro uit voor onderzoek ULB en VUB naar AI op school"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-17",
    "onderwerp": "Minder lange stage of in zomervakantie: hogescholen trekken aan alarmbel over tekort aan stageplaatsen in zorg",
    "links": [
@@ -655,17 +677,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.Yb5NwOx7w",
      "titel": "Scholengroep SKOBO in Brugge schenkt geen alcohol meer op activiteiten"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-16",
-   "onderwerp": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.LNWRX0R0V",
-     "titel": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval"
     }
    ]
   },
