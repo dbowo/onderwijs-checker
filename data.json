@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-19T23:07:38+00:00",
+ "bijgewerkt": "2026-12-20T10:48:04+00:00",
  "artikels": [
+  {
+   "site": "HLN",
+   "titel": "EXCLUSIEF. Thibaut (18) werd door zeven scholen definitief geschorst, zelfs al op de lagere school. Nu is hij afgestudeerd: “Ik heb vaak om hulp gevraagd”",
+   "url": "https://www.hln.be/binnenland/exclusief-thibaut-18-werd-door-zeven-scholen-definitief-geschorst-zelfs-al-op-de-lagere-school-nu-is-hij-afgestudeerd-ik-heb-vaak-om-hulp-gevraagd~ab9c4b21/",
+   "datum": "2026-12-20"
+  },
   {
    "site": "HLN",
    "titel": "Brussel trekt 1,5 miljoen euro uit voor onderzoek ULB en VUB naar AI op school",
@@ -616,6 +622,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-20",
+   "onderwerp": "EXCLUSIEF. Thibaut (18) werd door zeven scholen definitief geschorst, zelfs al op de lagere school. Nu is hij afgestudeerd: “Ik heb vaak om hulp gevraagd”",
+   "links": [
+    {
+     "site": "HLN",
+     "url": "https://www.hln.be/binnenland/exclusief-thibaut-18-werd-door-zeven-scholen-definitief-geschorst-zelfs-al-op-de-lagere-school-nu-is-hij-afgestudeerd-ik-heb-vaak-om-hulp-gevraagd~ab9c4b21/",
+     "titel": "EXCLUSIEF. Thibaut (18) werd door zeven scholen definitief geschorst, zelfs al op de lagere school. Nu is hij afgestudeerd: “Ik heb vaak om hulp gevraagd”"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-18",
    "onderwerp": "Brussel maakt 13,8 miljoen euro vrij voor 463 projecten tegen schooluitval",
    "links": [
@@ -846,22 +863,6 @@
      "site": "VRT NWS",
      "url": "https://vrtnws.be/p.11p4PkBoq",
      "titel": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-10",
-   "onderwerp": "Leerkrachten secundair steunen nieuwe minimumdoelen, maar waarschuwen voor werklast",
-   "links": [
-    {
-     "site": "GVA",
-     "url": "https://www.gva.be/binnenland/leerkrachten-secundair-steunen-nieuwe-minimumdoelen-maar-waarschuwen-voor-werklast/165908446.html",
-     "titel": "Leerkrachten secundair steunen nieuwe minimumdoelen, maar waarschuwen voor werklast"
-    },
-    {
-     "site": "Nieuwsblad",
-     "url": "https://www.nieuwsblad.be/nieuws/leerkrachten-secundair-steunen-nieuwe-minimumdoelen-maar-waarschuwen-voor-werklast/165908175.html",
-     "titel": "Leerkrachten secundair steunen nieuwe minimumdoelen, maar waarschuwen voor werklast"
     }
    ]
   }
