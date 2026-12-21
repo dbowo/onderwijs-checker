@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-21T12:56:32+00:00",
+ "bijgewerkt": "2026-12-21T22:03:43+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Hechtel-Eksel betrekt verenigingen bij naschoolse opvang: jeugdharmonie start met muziekinitiatie voor lagereschoolkinderen",
+   "url": "https://vrtnws.be/p.5walDZxXd",
+   "datum": "2026-12-21"
+  },
   {
    "site": "HLN",
    "titel": "EXCLUSIEF. Thibaut (18) werd door zeven scholen definitief geschorst, zelfs al op de lagere school. Nu is hij afgestudeerd: “Ik heb vaak om hulp gevraagd”",
@@ -622,6 +628,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-21",
+   "onderwerp": "Hechtel-Eksel betrekt verenigingen bij naschoolse opvang: jeugdharmonie start met muziekinitiatie voor lagereschoolkinderen",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.5walDZxXd",
+     "titel": "Hechtel-Eksel betrekt verenigingen bij naschoolse opvang: jeugdharmonie start met muziekinitiatie voor lagereschoolkinderen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-20",
    "onderwerp": "EXCLUSIEF. Thibaut (18) werd door zeven scholen definitief geschorst, zelfs al op de lagere school. Nu is hij afgestudeerd: “Ik heb vaak om hulp gevraagd”",
    "links": [
@@ -852,17 +869,6 @@
      "site": "HLN",
      "url": "https://www.hln.be/onderwijs/minister-demir-wil-opnieuw-tuchtmeesters-op-scholen-leerlingen-hebben-grenzen-nodig~a76f9465/",
      "titel": "Minister Demir wil opnieuw tuchtmeesters op scholen: “Leerlingen hebben grenzen nodig”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-11",
-   "onderwerp": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen",
-   "links": [
-    {
-     "site": "VRT NWS",
-     "url": "https://vrtnws.be/p.11p4PkBoq",
-     "titel": "Onderwijspact is rond: kleinere kleuterklassen, minder planlast en eenvoudigere regels voor scholen"
     }
    ]
   }
