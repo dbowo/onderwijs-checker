@@ -1,6 +1,30 @@
 {
- "bijgewerkt": "2026-12-26T18:51:04+00:00",
+ "bijgewerkt": "2026-12-26T23:39:06+00:00",
  "artikels": [
+  {
+   "site": "Nieuwsblad",
+   "titel": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen",
+   "url": "https://www.nieuwsblad.be/binnenland/live-cyberaanvallen.-leerplatform-vlaamse-universiteiten-en-hogescholen-nog-minstens-24-uur-niet-bereikbaar-studenten-uantwerpen-kunnen-lesopnames-raadplegen/166553645.html",
+   "datum": "2026-12-26"
+  },
+  {
+   "site": "Nieuwsblad",
+   "titel": "Dit is wat we al weten over problemen met studentenplatform van Vlaamse universiteiten en hogescholen",
+   "url": "https://www.nieuwsblad.be/onderwijs/dit-is-wat-we-al-weten-over-problemen-met-studentenplatform-van-vlaamse-universiteiten-en-hogescholen/166761161.html",
+   "datum": "2026-12-26"
+  },
+  {
+   "site": "GVA",
+   "titel": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen",
+   "url": "https://www.gva.be/binnenland/live-cyberaanvallen.-leerplatform-vlaamse-universiteiten-en-hogescholen-nog-minstens-24-uur-niet-bereikbaar-studenten-uantwerpen-kunnen-lesopnames-raadplegen/166556659.html",
+   "datum": "2026-12-26"
+  },
+  {
+   "site": "GVA",
+   "titel": "Dit is wat we al weten over problemen met studentenplatform van Vlaamse universiteiten en hogescholen",
+   "url": "https://www.gva.be/binnenland/dit-is-wat-we-al-weten-over-problemen-met-studentenplatform-van-vlaamse-universiteiten-en-hogescholen/166762024.html",
+   "datum": "2026-12-26"
+  },
   {
    "site": "HLN",
    "titel": "Beelden die je kan ruiken: inspectie haalt 40 katten uit hallucinant smerige woning in Eindhoven",
@@ -634,6 +658,22 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-26",
+   "onderwerp": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen",
+   "links": [
+    {
+     "site": "GVA",
+     "url": "https://www.gva.be/binnenland/live-cyberaanvallen.-leerplatform-vlaamse-universiteiten-en-hogescholen-nog-minstens-24-uur-niet-bereikbaar-studenten-uantwerpen-kunnen-lesopnames-raadplegen/166556659.html",
+     "titel": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen"
+    },
+    {
+     "site": "Nieuwsblad",
+     "url": "https://www.nieuwsblad.be/binnenland/live-cyberaanvallen.-leerplatform-vlaamse-universiteiten-en-hogescholen-nog-minstens-24-uur-niet-bereikbaar-studenten-uantwerpen-kunnen-lesopnames-raadplegen/166553645.html",
+     "titel": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-22",
    "onderwerp": "Beelden die je kan ruiken: inspectie haalt 40 katten uit hallucinant smerige woning in Eindhoven",
    "links": [
@@ -864,17 +904,6 @@
      "site": "HLN",
      "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
      "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-11",
-   "onderwerp": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/binnenland/onderwijsveld-en-minister-demir-stellen-pact-met-182-maatregelen-voor-van-connectleerkracht-tot-minder-financieringspotjes~a012b977/",
-     "titel": "Onderwijsveld en minister Demir stellen pact met 182 maatregelen voor: van connectleerkracht tot minder financieringspotjes"
     }
    ]
   }
