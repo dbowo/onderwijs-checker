@@ -1,6 +1,12 @@
 {
- "bijgewerkt": "2026-12-28T14:12:41+00:00",
+ "bijgewerkt": "2026-12-28T23:50:04+00:00",
  "artikels": [
+  {
+   "site": "VRT NWS",
+   "titel": "Boutersem koopt grond voor trage weg naar basisschool De Notelaar",
+   "url": "https://vrtnws.be/p.E1d6vM3OE",
+   "datum": "2026-12-28"
+  },
   {
    "site": "Nieuwsblad",
    "titel": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen",
@@ -658,6 +664,17 @@
  ],
  "onderwerpen": [
   {
+   "datum": "2026-12-28",
+   "onderwerp": "Boutersem koopt grond voor trage weg naar basisschool De Notelaar",
+   "links": [
+    {
+     "site": "VRT NWS",
+     "url": "https://vrtnws.be/p.E1d6vM3OE",
+     "titel": "Boutersem koopt grond voor trage weg naar basisschool De Notelaar"
+    }
+   ]
+  },
+  {
    "datum": "2026-12-26",
    "onderwerp": "LIVE CYBERAANVALLEN. Leerplatform Vlaamse universiteiten en hogescholen nog minstens 24 uur niet bereikbaar - Studenten UAntwerpen kunnen lesopnames raadplegen",
    "links": [
@@ -893,17 +910,6 @@
      "site": "Nieuwsblad",
      "url": "https://www.nieuwsblad.be/onderwijs/zuhal-demir-verdedigt-haar-onderwijspact-te-zot-voor-woorden-dat-onze-kleuterklassen-zo-groot-zijn-als-vandaag/165920660.html",
      "titel": "Zuhal Demir verdedigt haar ‘onderwijspact’: “Te zot voor woorden dat onze kleuterklassen zo groot zijn als vandaag”"
-    }
-   ]
-  },
-  {
-   "datum": "2026-12-11",
-   "onderwerp": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir",
-   "links": [
-    {
-     "site": "HLN",
-     "url": "https://www.hln.be/vtm-nieuws/stel-hier-uw-vragen-aan-minister-van-onderwijs-zuhal-demir~ad822f59/",
-     "titel": "Stel hier uw vragen aan minister van Onderwijs Zuhal Demir"
     }
    ]
   }
